@@ -1,0 +1,13 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      ROUTING_RESET_ON_START: "false"
+    volumes:
+      - routing-data:/var/lib/order-routing
+    restart: unless-stopped
+
+volumes:
+  routing-data:
