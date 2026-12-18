@@ -2,7 +2,7 @@
 
 A small web service that takes a delivery order and picks the best valid **driver + truck** pair from the fleet in `data/`, or explains clearly which rules blocked it.
 
-Built with Python 3.12, FastAPI and SQLite. The brief is in [ASSIGNMENT.md](ASSIGNMENT.md) and the data format is in [docs/DATA_DICTIONARY.md](docs/DATA_DICTIONARY.md).
+Built with Python 3.12, FastAPI and SQLite. The brief is in [ASSIGNMENT.md](ASSIGNMENT.md), the data format is in [docs/DATA_DICTIONARY.md](docs/DATA_DICTIONARY.md), and the design document (architecture, data model, algorithm and trade-offs) is in [docs/DESIGN.md](docs/DESIGN.md).
 
 ## Contents
 
